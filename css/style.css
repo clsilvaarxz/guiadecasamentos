@@ -1,0 +1,232 @@
+li{
+    display: inline-block;
+}
+.izap{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.irelogio{
+    margin-top: 20px;
+    margin-bottom: 10px;
+}
+.isocial{
+    margin-top: 70px;
+}
+.d1{
+    background-color: rgb(212, 181, 172);
+    height: 200px;
+}
+.d2{
+    background-color: rgb(200, 144, 129);
+    height: 200px;
+}
+.d3{
+    background-color: rgb(138, 80, 65);
+    height: 200px;
+}
+.d4{
+    background-color: rgb(216, 86, 50);
+    height: 200px;
+}
+
+.s2{
+    border-top: 4px solid black;
+    background-color: rgb(159, 42, 42);
+    color: white;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    font-size: 20px;
+}
+.s3 h1{
+    font-size: 24px;
+    font-weight: 800;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+
+.s3 h2{
+    text-align: justify;
+    font-size: 16px;
+    line-height: 30px;
+    margin-left: 10%;
+    margin-right: 10%;
+}
+
+.s3 button{
+    color: rgb(255, 255, 255);
+    background-color: rgb(14, 13, 13);
+    padding: 10px;
+    font-size: 20px;
+    border: none;
+    margin-top: 10px;
+}
+.s3{
+    background-color: rgb(237, 193, 201);
+}
+
+.s4 img{
+    width: 15%;
+}
+.s4{
+    background-color: rgb(237, 193, 201);
+}
+.s4 div{
+    background-color: rgb(192, 162, 162);
+    padding: 2%;
+    border-radius: 20px;
+    border: 10px solid rgb(237, 193, 201);
+    
+}
+.s4 h3{
+    color: rgb(237, 193, 201);
+    margin-bottom: 20px;
+}
+.s4 h5{
+    margin-left: 5%;
+    margin-right: 5%;
+    text-align: justify;
+}
+.s5{
+    background-color: rgb(237, 193, 201);
+    
+}
+.s5 h1{
+    font-size: 20px;
+    font-weight: 900;
+}
+.s5 h2{
+    color: rgb(203, 8, 43);
+    margin-bottom: 20px;
+}
+.s5 h3{
+    line-height: 30px;
+    margin-left: 10%;
+    text-align: justify;
+    margin-right: 10%;
+}
+.s6{
+    background-color: rgb(237, 193, 201);
+    text-align: center;
+}
+
+.s6 div{
+    background-color: white;
+    border-radius: 30px;
+    border: 10px solid rgb(237, 193, 201);
+}
+.s6 h2{
+    color: red;
+    margin-bottom: 10px;
+}
+.s6 h3{
+    line-height: 20px;
+    margin-left: 20%;
+    margin-right: 20%;
+}
+.s7{
+     background-color: rgb(237, 193, 201);
+     text-align: center;
+}
+.s7 img{
+    height: 200px;
+}
+.faled1{
+background-color: rgb(255, 189, 200);
+color: white;
+}
+.faled2{
+background-color: rgb(222, 165, 175);
+color: white;
+}
+.faled3{
+background-color: rgb(181, 137, 145);
+color: white
+}
+.fales3 h1{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    font-size: 21px;
+    font-weight: 800;
+}
+.fales4{
+    background-color:rgb(255, 207, 216);
+}
+.faled5 h1{
+    color: brown;
+    font-size: 24px;
+    font-weight: 900;
+    margin-top: 50px;
+    margin-bottom: 30px;
+}
+.faled5 img{
+    margin-top: 20px;
+    margin-right:10px;
+}
+.parceiros3{
+    font-size: 50px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.parceiros3 div{
+    padding: 20px;
+    border-radius: 40px;
+    border:15px solid white
+}
+.parceiros3 img{
+    border-radius: 50px;
+}
+.funcionarioss3{
+    padding-left: 10%;
+    padding-right:10%;  
+}
+.funcionarioss3 div{
+    border: 10px solid white;
+    border-radius: 20px;
+    background-color:rgb(198,170,175);
+}
+.funcionarioss3 img{
+    height: 300px;
+    margin-top: 20px;
+}
+.funcionarioss3 h1{
+    font-size: 18px;
+    font-weight: 900;
+}
+.funcionarioss3 h2{
+    font-size: 16px;
+    color: white;
+    background-color: black;
+    width: 80%;
+    padding: 2px;
+    margin-left: 10%;
+    margin-bottom: 10px;
+    border-radius: 20px;
+}
+.servicoss3{
+    padding-left: 10%;
+    padding-right:10%; 
+}
+.servicoss3 div{
+    border: 10px solid white;
+    border-radius: 20px;
+    background-color:rgb(198,170,175);
+}
+.servicoss3 img{
+    font-size: 16px;
+    color: white;
+    width: 80%;
+    padding: 2px;
+    margin-left: 10%;
+    margin-bottom: 10px;
+    border-radius: 20px;
+    height: 400px;
+    margin-top: 20px;
+}
+.servicoss3 h1{
+    font-size: 18px;
+    font-weight: 900;
+}
+a{
+    color: white;
+}
+
